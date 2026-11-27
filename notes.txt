@@ -1,0 +1,21 @@
+first step is to instal py version andd check it with cmd python --version
+
+->
+a) creatin a vertual enviroment
+
+python -m venv your ver env name
+eg: python -m venv
+
+
+b) activating vertual enviroment
+
+virtual env name \Scripts\activate
+
+c) install all requirement manually like pip install pandas
+  or by all in one cmdd like make a requirement.txt file an put them to ibbstall all the needes libraries 
+  then do this pip install -r requirement.txt   
+  where -r is for regression means it instaalll all in sequential manner
+
+d) run my.py file using this without jupyter python my.py
+
+4th alternative
